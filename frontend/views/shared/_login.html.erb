@@ -1,0 +1,36 @@
+<%= form_tag({:controller => "session",:action => "login"}, :method => "post", :class => "login mb-2") do %>
+    <p class="alert alert-danger"><%= t "login.login_fail" %></p>
+    <p class="alert alert-success"><%= t "login.login_success" %>.</p>
+    <div class="form-group">
+      <input id="user_username" type="text" name="username" size="30" placeholder="<%= t "login.username_placeholder" %>" class="form-control" aria-label="<%= t "login.username_aria_label" %>" />
+    </div>
+    <div class="form-group">
+      <input id="user_password" type="password" name="password" size="30" placeholder="<%= t "login.password_placeholder" %>" class="form-control" aria-label="<%= t "login.password_aria_label" %>" />
+    </div>
+  <input class="mt-2 btn btn-primary navbar-btn" type="submit" name="commit" value="<%= t("login.login") %>" id="login" />
+<% end %>
+<div>
+    <p style="text-align: center;">**************** W A R N I N G ****************<p>
+    <p>You are accessing a computer system operated by the Smithsonian Institution, an instrumentality of the United States.
+    Unauthorized access, use, or modification of this system or of data contained in it, or in transit to or from this system,
+    may constitute a violation of the Computer Fraud and Abuse Act Section 1030 (Title 18 of the U.S. Code). Violators are
+    subject to criminal and civil penalties.</p>
+
+    <p>While using Smithsonian computers and networks, you should have no expectation of privacy. System use may be monitored,
+    recorded, and subject to audit. Use of this system indicates consent to monitoring and recording. All computer users
+    must read and understand Smithsonian Directive 931, Use of Computers, Telecommunications Devices, and Networks,
+    acknowledge acceptance of the User Agreement, and annually complete on-line computer security awareness training (CSAT).</p>
+
+    <p>Any violation of these policies or suspected incidents should be promptly reported to the Smithsonian:
+    <a href="mailto:OCIOServiceDesk@si.edu">OCIOServiceDesk@si.edu</a>, (202) 633-4000.</p>
+
+    <p>Use of this system or any other IT assets constitutes agreement not to disclosure Personally Identifiable Information
+    (PII) or other sensitive or confidential information, such as details of proprietary technology. Users of this system
+    are required to properly secure printed reports with confidential or sensitive information; store files with this
+    information only on an encrypted flash drive, and dispose of printed and electronic versions of sensitive data immediately
+    after use (i.e., shred hardcopy reports and overwrite, shred, or degauss removable electronic media).</p>
+
+    <p>Please report any privacy concerns to the Smithsonian: <a href="mailto:PrivacyOffice@si.edu">PrivacyOffice@si.edu</a>.</p>
+
+    <p>To agree to these terms and conditions, type in your SI Username and Password on this login page.</p>
+</div>
